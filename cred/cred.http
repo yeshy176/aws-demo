@@ -1,0 +1,6 @@
+@cred_HostAddress = http://localhost:5103
+
+GET {{cred_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
